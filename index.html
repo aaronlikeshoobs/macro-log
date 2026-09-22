@@ -558,8 +558,9 @@
     const tg = state.targetPresets[presetKey];
     const { label: dateLabel, isToday } = fmtDateLabel(state.currentDate);
     const dayEntriesAll = state.entries.filter(e => e.date === state.currentDate).sort((a,b) => (a.time||'').localeCompare(b.time||''));
-    const dayEntries = dayEntriesAll.filter(e => e.kind !== 'symptom');
+    const dayEntries = dayEntriesAll.filter(e => e.kind !== 'symptom' && e.kind !== 'lifestyle');
     const daySymptoms = dayEntriesAll.filter(e => e.kind === 'symptom');
+    const dayLifestyle = dayEntriesAll.filter(e => e.kind === 'lifestyle');
     const mealGroups = {};
     dayEntries.forEach(e => { (mealGroups[e.meal] = mealGroups[e.meal] || []).push(e); });
     const calRange = rangeFor(tg.cal, 0.08);
@@ -652,6 +653,7 @@
       <div class="mt-tabs">
         <button class="mt-tab ${state.entryTab==='meal' ? 'active' : ''}" data-tab="meal">🍴 Meal</button>
         <button class="mt-tab ${state.entryTab==='symptom' ? 'symptom-active' : ''}" data-tab="symptom">⚠️ Upset stomach / BM</button>
+        <button class="mt-tab ${state.entryTab==='lifestyle' ? 'symptom-active' : ''}" data-tab="lifestyle">🌙 Sleep / drinks</button>
       </div>
       ${state.entryTab === 'meal' && skippableMeals.length ? `
         <div class="mt-skip-row">
@@ -660,7 +662,12 @@
         </div>
       ` : ''}
       <div class="mt-form">
-        ${state.entryTab === 'meal' ? `
+        ${state.entryTab === 'lifestyle' ? `
+          <div class="mt-form-row">
+            <div style="flex:1 1 140px;"><label>Sleep (hours)</label><input id="mt-in-sleep" type="number" step="0.1" min="0" max="14" inputmode="decimal" placeholder="e.g. 7.5" /></div>
+            <div style="flex:1 1 140px;"><label>Drinks</label><input id="mt-in-drinks" type="number" step="1" min="0" max="20" inputmode="numeric" placeholder="e.g. 2" /></div>
+          </div>
+        ` : state.entryTab === 'meal' ? `
           <div class="mt-form-row">
             <div class="mt-form-name" style="flex:3 1 220px;"><label>What did you eat?</label><input id="mt-in-name" type="text" placeholder="e.g. Turkey chili, one bowl, no cheese" autocapitalize="sentences" autocomplete="off" autocorrect="on" enterkeyhint="done" /></div>
             <div class="mt-form-meal"><label>Meal</label>
@@ -681,7 +688,7 @@
           <label style="font-family:var(--font-mono); font-size:9px; text-transform:uppercase; color:var(--muted); letter-spacing:0.05em; display:block; margin-bottom:5px;">Notes (optional)</label>
           <input id="mt-in-symptom" type="text" placeholder="e.g. started ~2pm, about an hour after lunch" autocapitalize="sentences" autocomplete="off" enterkeyhint="done" style="margin-bottom:0;" />
         `}
-        <button class="mt-add-btn" id="mt-add-btn" style="margin-top:10px; ${state.entryTab==='symptom' ? 'background:var(--over);' : ''}" ${state.syncing?'disabled':''}>${state.syncing ? 'Saving\u2026' : (state.entryTab === 'meal' ? `+ Add to ${isToday ? "today's" : "this day's"} log` : '+ Log symptom')}</button>
+        <button class="mt-add-btn" id="mt-add-btn" style="margin-top:10px; ${state.entryTab==='symptom' ? 'background:var(--over);' : ''}" ${state.syncing?'disabled':''}>${state.syncing ? 'Saving\u2026' : (state.entryTab === 'meal' ? `+ Add to ${isToday ? "today's" : "this day's"} log` : state.entryTab === 'lifestyle' ? '+ Log' : '+ Log symptom')}</button>
       </div>
       <div class="mt-sync ${state.syncErr ? 'err' : ''}">${state.syncErr ? 'Sync error: ' + escapeHtml(state.syncErr) : 'Synced to GitHub &middot; macros estimated by Claude'}</div>
 
@@ -693,7 +700,13 @@
             <button class="mt-del" data-id="${s.id}" aria-label="Delete entry">&times;</button>
           </div>
         `).join('') : ''}
-        ${dayEntries.length === 0 && daySymptoms.length === 0 ? '<div class="mt-empty">Nothing logged yet.</div>' :
+        ${dayLifestyle.length ? dayLifestyle.map(l => `
+          <div class="mt-symptom-item" style="background:rgba(90,140,255,0.08);">
+            <div><span class="mt-symptom-tag" style="background:#5a8cff;">🌙</span>${l.sleepHours != null ? l.sleepHours + ' hrs sleep' : ''}${l.sleepHours != null && l.drinks != null ? ' &middot; ' : ''}${l.drinks != null ? l.drinks + ' drink' + (l.drinks === 1 ? '' : 's') : ''}</div>
+            <button class="mt-del" data-id="${l.id}" aria-label="Delete entry">&times;</button>
+          </div>
+        `).join('') : ''}
+        ${dayEntries.length === 0 && daySymptoms.length === 0 && dayLifestyle.length === 0 ? '<div class="mt-empty">Nothing logged yet.</div>' :
           dayEntries.length === 0 ? '' :
           Object.keys(mealGroups).map(meal => `
             <div class="mt-log-meal" style="margin-top:10px">${meal}</div>
@@ -823,6 +836,17 @@
           cal: null, protein: null, fat: null, carb: null, status: 'estimating',
           time: timeStr,
         };
+      } else if (state.entryTab === 'lifestyle') {
+        const sleepRaw = document.getElementById('mt-in-sleep').value.trim();
+        const drinksRaw = document.getElementById('mt-in-drinks').value.trim();
+        if (!sleepRaw && !drinksRaw) return;
+        entry = {
+          id: 'e-' + Date.now() + '-' + Math.random().toString(36).slice(2,7),
+          date: state.currentDate, kind: 'lifestyle',
+          sleepHours: sleepRaw ? Number(sleepRaw) : null,
+          drinks: drinksRaw ? Number(drinksRaw) : null,
+          time: timeStr,
+        };
       } else {
         const type = document.getElementById('mt-in-symptype').value;
         const note = document.getElementById('mt-in-symptom').value.trim();
@@ -835,6 +859,7 @@
       state.entries.push(entry);
       const q = loadQueue(); q.push(entry); saveQueue(q); // survive a reload even if the write below fails
       if (state.entryTab === 'meal') { document.getElementById('mt-in-name').value = ''; }
+      else if (state.entryTab === 'lifestyle') { document.getElementById('mt-in-sleep').value = ''; document.getElementById('mt-in-drinks').value = ''; }
       else { document.getElementById('mt-in-symptom').value = ''; }
       await persist();
 
