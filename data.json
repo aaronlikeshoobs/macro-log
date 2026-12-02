@@ -1556,6 +1556,30 @@
       "carb": 14,
       "status": "estimated",
       "time": "19:40"
+    },
+    {
+      "id": "e-1796225237375-0-cw1",
+      "date": "2026-12-01",
+      "meal": "Snack",
+      "name": "Kirkland granola protein bar",
+      "cal": 200,
+      "protein": 12,
+      "fat": 8,
+      "carb": 22,
+      "status": "estimated",
+      "time": "21:00"
+    },
+    {
+      "id": "e-1796225237375-1-g38",
+      "date": "2026-12-01",
+      "meal": "Snack",
+      "name": "Sumatra mandarin oranges, tiny (1.5)",
+      "cal": 40,
+      "protein": 1,
+      "fat": 0,
+      "carb": 10,
+      "status": "estimated",
+      "time": "21:00"
     }
   ],
   "targetPresets": {
