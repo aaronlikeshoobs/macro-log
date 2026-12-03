@@ -1580,6 +1580,90 @@
       "carb": 10,
       "status": "estimated",
       "time": "21:00"
+    },
+    {
+      "id": "e-1796310730554-0-x60",
+      "date": "2026-12-02",
+      "meal": "Breakfast",
+      "name": "Dave's bagel, plant cream cheese, 2 scrambled eggs (no fat)",
+      "cal": 500,
+      "protein": 22,
+      "fat": 18,
+      "carb": 59,
+      "status": "estimated",
+      "time": "10:00"
+    },
+    {
+      "id": "e-1796310730554-1-oet",
+      "date": "2026-12-02",
+      "meal": "Snack",
+      "name": "Vega protein shake (1 scoop, water) + 5 g creatine",
+      "cal": 150,
+      "protein": 25,
+      "fat": 4,
+      "carb": 5,
+      "status": "estimated",
+      "time": "12:28"
+    },
+    {
+      "id": "e-1796310730554-2-6ye",
+      "date": "2026-12-02",
+      "meal": "Lunch",
+      "name": "Chicken breast (~6 oz), brown rice/quinoa (~3/4 cup), sauteed kale",
+      "cal": 500,
+      "protein": 58,
+      "fat": 12,
+      "carb": 38,
+      "status": "estimated",
+      "time": "14:25"
+    },
+    {
+      "id": "e-1796310730554-3-2bm",
+      "date": "2026-12-02",
+      "meal": "Snack",
+      "name": "Banana",
+      "cal": 105,
+      "protein": 1,
+      "fat": 0,
+      "carb": 27,
+      "status": "estimated",
+      "time": "17:21"
+    },
+    {
+      "id": "e-1796310730554-4-46e",
+      "date": "2026-12-02",
+      "meal": "Dinner",
+      "name": "Burger 7 oz (80/20) on bun w/ avocado, mayo, mushrooms; potato + sweet potato wedges",
+      "cal": 1000,
+      "protein": 45,
+      "fat": 59,
+      "carb": 69,
+      "status": "estimated",
+      "time": "18:30"
+    },
+    {
+      "id": "e-1796310730554-5-758",
+      "date": "2026-12-02",
+      "meal": "Snack",
+      "name": "Dark beer (1.5)",
+      "cal": 260,
+      "protein": 2,
+      "fat": 0,
+      "carb": 21,
+      "status": "estimated",
+      "time": "19:30"
+    },
+    {
+      "id": "e-1796310730554-6-65i",
+      "date": "2026-12-02",
+      "meal": "Snack",
+      "name": "Scotcharoo (1)",
+      "cal": 220,
+      "protein": 3,
+      "fat": 9,
+      "carb": 33,
+      "status": "estimated",
+      "time": "20:00"
     }
   ],
   "targetPresets": {
