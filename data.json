@@ -1772,6 +1772,54 @@
       "carb": 20,
       "status": "estimated",
       "time": "20:00"
+    },
+    {
+      "id": "e-1796514834832-0-cf8",
+      "date": "2026-12-05",
+      "meal": "Breakfast",
+      "name": "3 scrambled eggs, 3 oz ground beef (80/20), roasted sweet potato wedges",
+      "cal": 630,
+      "protein": 35,
+      "fat": 36,
+      "carb": 40,
+      "status": "estimated",
+      "time": "11:37"
+    },
+    {
+      "id": "e-1796514834832-1-oqc",
+      "date": "2026-12-05",
+      "meal": "Snack",
+      "name": "Vega protein shake (1 scoop, water) + 5 g creatine",
+      "cal": 160,
+      "protein": 30,
+      "fat": 3,
+      "carb": 5,
+      "status": "estimated",
+      "time": "11:45"
+    },
+    {
+      "id": "e-1796514834832-2-8h8",
+      "date": "2026-12-05",
+      "meal": "Lunch",
+      "name": "PB&J on seeded bread (mixed nut butter, strawberry jam)",
+      "cal": 560,
+      "protein": 18,
+      "fat": 24,
+      "carb": 74,
+      "status": "estimated",
+      "time": "14:12"
+    },
+    {
+      "id": "e-1796514834832-3-n1k",
+      "date": "2026-12-05",
+      "meal": "Snack",
+      "name": "Macaroons (2)",
+      "cal": 200,
+      "protein": 2,
+      "fat": 10,
+      "carb": 25,
+      "status": "estimated",
+      "time": "14:30"
     }
   ],
   "targetPresets": {
