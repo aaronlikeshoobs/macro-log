@@ -1712,6 +1712,66 @@
       "carb": 49,
       "status": "estimated",
       "time": "20:00"
+    },
+    {
+      "id": "e-1796485853256-0-50x",
+      "date": "2026-12-04",
+      "meal": "Breakfast",
+      "name": "Classic eggs breakfast: 2 fried eggs, hamburger patty, fruit, sourdough (no butter)",
+      "cal": 740,
+      "protein": 47,
+      "fat": 41,
+      "carb": 46,
+      "status": "estimated",
+      "time": "09:40"
+    },
+    {
+      "id": "e-1796485853256-1-xce",
+      "date": "2026-12-04",
+      "meal": "Lunch",
+      "name": "Spicy tuna sushi rolls (10 pieces) w/ spicy mayo",
+      "cal": 500,
+      "protein": 22,
+      "fat": 12,
+      "carb": 69,
+      "status": "estimated",
+      "time": "12:56"
+    },
+    {
+      "id": "e-1796485853256-2-go4",
+      "date": "2026-12-04",
+      "meal": "Snack",
+      "name": "Mixed nuts (handful)",
+      "cal": 170,
+      "protein": 5,
+      "fat": 15,
+      "carb": 6,
+      "status": "estimated",
+      "time": "15:30"
+    },
+    {
+      "id": "e-1796485853256-3-4k1",
+      "date": "2026-12-04",
+      "meal": "Dinner",
+      "name": "Oysters (3), crab (~3 oz) w/ creamy sauce, salami, baguette, 2 glasses champagne, half a chocolate",
+      "cal": 910,
+      "protein": 38,
+      "fat": 37,
+      "carb": 48,
+      "status": "estimated",
+      "time": "18:30"
+    },
+    {
+      "id": "e-1796485853256-4-7w2",
+      "date": "2026-12-04",
+      "meal": "Snack",
+      "name": "Black Dog chocolate bar (half)",
+      "cal": 200,
+      "protein": 3,
+      "fat": 13,
+      "carb": 20,
+      "status": "estimated",
+      "time": "20:00"
     }
   ],
   "targetPresets": {
