@@ -1820,6 +1820,18 @@
       "carb": 25,
       "status": "estimated",
       "time": "14:30"
+    },
+    {
+      "id": "e-1796669773858-0-2oq",
+      "date": "2026-12-07",
+      "meal": "Breakfast",
+      "name": "2 scrambled eggs (no fat) + seeded toast with PB & jelly",
+      "cal": 450,
+      "protein": 24,
+      "fat": 24,
+      "carb": 38,
+      "status": "estimated",
+      "time": "10:55"
     }
   ],
   "targetPresets": {
