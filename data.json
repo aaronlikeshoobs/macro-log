@@ -1844,6 +1844,18 @@
       "carb": 5,
       "status": "estimated",
       "time": "11:47"
+    },
+    {
+      "id": "e-1796683551464-0-pke",
+      "date": "2026-12-07",
+      "meal": "Lunch",
+      "name": "Tuna salad (1 can, 1 tbsp avocado oil mayo) on seeded toast",
+      "cal": 340,
+      "protein": 31,
+      "fat": 14,
+      "carb": 19,
+      "status": "estimated",
+      "time": "14:44"
     }
   ],
   "targetPresets": {
