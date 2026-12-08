@@ -1856,6 +1856,54 @@
       "carb": 19,
       "status": "estimated",
       "time": "14:44"
+    },
+    {
+      "id": "e-1796696610558-0-koz",
+      "date": "2026-12-07",
+      "meal": "Dinner",
+      "name": "6 oz sliced steak",
+      "cal": 330,
+      "protein": 46,
+      "fat": 15,
+      "carb": 0,
+      "status": "estimated",
+      "time": "18:22"
+    },
+    {
+      "id": "e-1796696610558-1-1bh",
+      "date": "2026-12-07",
+      "meal": "Dinner",
+      "name": "Pan-fried latkes (3 pieces)",
+      "cal": 250,
+      "protein": 4,
+      "fat": 13,
+      "carb": 30,
+      "status": "estimated",
+      "time": "18:22"
+    },
+    {
+      "id": "e-1796696610558-2-718",
+      "date": "2026-12-07",
+      "meal": "Dinner",
+      "name": "Salad: 4 slices avocado, balsamic reduction, olive oil",
+      "cal": 220,
+      "protein": 3,
+      "fat": 17,
+      "carb": 16,
+      "status": "estimated",
+      "time": "18:22"
+    },
+    {
+      "id": "e-1796696610558-3-spy",
+      "date": "2026-12-07",
+      "meal": "Dinner",
+      "name": "Applesauce (~1/4 cup)",
+      "cal": 40,
+      "protein": 0,
+      "fat": 0,
+      "carb": 10,
+      "status": "estimated",
+      "time": "18:22"
     }
   ],
   "targetPresets": {
