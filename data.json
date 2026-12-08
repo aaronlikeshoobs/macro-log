@@ -1940,6 +1940,18 @@
       "carb": 5,
       "status": "estimated",
       "time": "11:14"
+    },
+    {
+      "id": "e-1796768430501-0-0fs",
+      "date": "2026-12-08",
+      "meal": "Lunch",
+      "name": "Tuna sandwich (1 can, 1 tbsp avocado oil mayo, 2 slices Dave's bread)",
+      "cal": 460,
+      "protein": 36,
+      "fat": 16,
+      "carb": 38,
+      "status": "estimated",
+      "time": "14:00"
     }
   ],
   "targetPresets": {
