@@ -1916,6 +1916,18 @@
       "carb": 18,
       "status": "estimated",
       "time": "20:30"
+    },
+    {
+      "id": "e-1796751619028-0-nzk",
+      "date": "2026-12-08",
+      "meal": "Breakfast",
+      "name": "2 scrambled eggs (no fat) + seeded toast",
+      "cal": 260,
+      "protein": 18,
+      "fat": 12,
+      "carb": 20,
+      "status": "estimated",
+      "time": "09:30"
     }
   ],
   "targetPresets": {
