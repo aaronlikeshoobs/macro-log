@@ -1904,6 +1904,18 @@
       "carb": 10,
       "status": "estimated",
       "time": "18:22"
+    },
+    {
+      "id": "e-1796743893483-0-dij",
+      "date": "2026-12-07",
+      "meal": "Snack",
+      "name": "Plain microwave popcorn (1/2 bag)",
+      "cal": 150,
+      "protein": 3,
+      "fat": 7,
+      "carb": 18,
+      "status": "estimated",
+      "time": "20:30"
     }
   ],
   "targetPresets": {
