@@ -2012,6 +2012,18 @@
       "carb": 5,
       "status": "estimated",
       "time": "19:42"
+    },
+    {
+      "id": "e-1796841741215-0-3ar",
+      "date": "2026-12-09",
+      "meal": "Snack",
+      "name": "Peanut butter Clif Bar (pre-hike)",
+      "cal": 250,
+      "protein": 10,
+      "fat": 8,
+      "carb": 41,
+      "status": "estimated",
+      "time": "08:00"
     }
   ],
   "targetPresets": {
