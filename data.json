@@ -2024,6 +2024,54 @@
       "carb": 41,
       "status": "estimated",
       "time": "08:00"
+    },
+    {
+      "id": "e-1796846360229-0-7pl",
+      "date": "2026-12-09",
+      "meal": "Breakfast",
+      "name": "3 scrambled eggs (no fat)",
+      "cal": 215,
+      "protein": 19,
+      "fat": 14,
+      "carb": 1,
+      "status": "estimated",
+      "time": "11:50"
+    },
+    {
+      "id": "e-1796846360229-1-vux",
+      "date": "2026-12-09",
+      "meal": "Breakfast",
+      "name": "3 pork breakfast sausage links",
+      "cal": 200,
+      "protein": 10,
+      "fat": 17,
+      "carb": 1,
+      "status": "estimated",
+      "time": "11:50"
+    },
+    {
+      "id": "e-1796846360229-2-mye",
+      "date": "2026-12-09",
+      "meal": "Breakfast",
+      "name": "Seeded toast with jelly",
+      "cal": 170,
+      "protein": 5,
+      "fat": 2,
+      "carb": 32,
+      "status": "estimated",
+      "time": "11:50"
+    },
+    {
+      "id": "e-1796846360229-3-zu8",
+      "date": "2026-12-09",
+      "meal": "Breakfast",
+      "name": "Clementine",
+      "cal": 35,
+      "protein": 1,
+      "fat": 0,
+      "carb": 9,
+      "status": "estimated",
+      "time": "11:50"
     }
   ],
   "targetPresets": {
