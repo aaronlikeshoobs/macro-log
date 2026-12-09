@@ -2000,6 +2000,18 @@
       "carb": 6,
       "status": "estimated",
       "time": "19:28"
+    },
+    {
+      "id": "e-1796787735758-0-8aw",
+      "date": "2026-12-08",
+      "meal": "Snack",
+      "name": "Vega protein shake (30g protein)",
+      "cal": 160,
+      "protein": 30,
+      "fat": 3,
+      "carb": 5,
+      "status": "estimated",
+      "time": "19:42"
     }
   ],
   "targetPresets": {
