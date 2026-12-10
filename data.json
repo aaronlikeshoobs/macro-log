@@ -2204,6 +2204,18 @@
       "carb": 20,
       "status": "estimated",
       "time": "09:50"
+    },
+    {
+      "id": "e-1796928115337-0-ojf",
+      "date": "2026-12-10",
+      "meal": "Snack",
+      "name": "Vega protein shake (with creatine)",
+      "cal": 160,
+      "protein": 30,
+      "fat": 3,
+      "carb": 5,
+      "status": "estimated",
+      "time": "10:40"
     }
   ],
   "targetPresets": {
