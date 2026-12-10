@@ -2216,6 +2216,18 @@
       "carb": 5,
       "status": "estimated",
       "time": "10:40"
+    },
+    {
+      "id": "e-1796933225670-0-vn7",
+      "date": "2026-12-10",
+      "meal": "Snack",
+      "name": "RXBAR Blueberry",
+      "cal": 210,
+      "protein": 12,
+      "fat": 9,
+      "carb": 24,
+      "status": "estimated",
+      "time": "12:06"
     }
   ],
   "targetPresets": {
