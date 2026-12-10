@@ -2168,6 +2168,30 @@
       "carb": 68,
       "status": "estimated",
       "time": "18:27"
+    },
+    {
+      "id": "e-1796916126834-0-s9u",
+      "date": "2026-12-09",
+      "meal": "Snack",
+      "name": "Vega protein shake (30g protein)",
+      "cal": 160,
+      "protein": 30,
+      "fat": 3,
+      "carb": 5,
+      "status": "estimated",
+      "time": "19:30"
+    },
+    {
+      "id": "e-1796916126834-1-9uu",
+      "date": "2026-12-09",
+      "meal": "Snack",
+      "name": "Kirkland Chewy Protein Bar, PB & chocolate chip",
+      "cal": 190,
+      "protein": 10,
+      "fat": 11,
+      "carb": 16,
+      "status": "estimated",
+      "time": "20:30"
     }
   ],
   "targetPresets": {
