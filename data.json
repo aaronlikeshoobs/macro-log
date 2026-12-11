@@ -2264,6 +2264,18 @@
       "carb": 58,
       "status": "estimated",
       "time": "19:24"
+    },
+    {
+      "id": "e-1797003067977-0-i81",
+      "date": "2026-12-10",
+      "meal": "Snack",
+      "name": "6 Ghirardelli peppermint bark squares",
+      "cal": 400,
+      "protein": 4,
+      "fat": 26,
+      "carb": 40,
+      "status": "estimated",
+      "time": "21:00"
     }
   ],
   "targetPresets": {
