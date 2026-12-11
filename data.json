@@ -2252,18 +2252,6 @@
       "carb": 34,
       "status": "estimated",
       "time": "13:30"
-    },
-    {
-      "id": "e-1796948112887-2-ddg",
-      "date": "2026-12-10",
-      "meal": "Lunch",
-      "name": "Sour cream with latkes",
-      "cal": 60,
-      "protein": 1,
-      "fat": 6,
-      "carb": 1,
-      "status": "estimated",
-      "time": "13:30"
     }
   ],
   "targetPresets": {
