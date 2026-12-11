@@ -2276,6 +2276,42 @@
       "carb": 40,
       "status": "estimated",
       "time": "21:00"
+    },
+    {
+      "id": "e-1797015197932-0-0uh",
+      "date": "2026-12-11",
+      "meal": "Breakfast",
+      "name": "2 scrambled eggs (no fat assumed)",
+      "cal": 140,
+      "protein": 12,
+      "fat": 10,
+      "carb": 1,
+      "status": "estimated",
+      "time": "10:45"
+    },
+    {
+      "id": "e-1797015197932-1-04a",
+      "date": "2026-12-11",
+      "meal": "Breakfast",
+      "name": "Toasted bagel (standard size)",
+      "cal": 260,
+      "protein": 10,
+      "fat": 2,
+      "carb": 52,
+      "status": "estimated",
+      "time": "10:45"
+    },
+    {
+      "id": "e-1797015197932-2-r6w",
+      "date": "2026-12-11",
+      "meal": "Breakfast",
+      "name": "Philadelphia plant-based cream cheese, 2 tbsp",
+      "cal": 70,
+      "protein": 1,
+      "fat": 6,
+      "carb": 2,
+      "status": "estimated",
+      "time": "10:45"
     }
   ],
   "targetPresets": {
