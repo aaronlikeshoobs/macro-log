@@ -2252,6 +2252,18 @@
       "carb": 34,
       "status": "estimated",
       "time": "14:30"
+    },
+    {
+      "id": "e-1796960417343-0-vm4",
+      "date": "2026-12-10",
+      "meal": "Dinner",
+      "name": "Tuna poke bowl (~5 oz tuna, ~1 cup rice, avocado, spicy mayo, cucumber)",
+      "cal": 640,
+      "protein": 43,
+      "fat": 25,
+      "carb": 58,
+      "status": "estimated",
+      "time": "19:24"
     }
   ],
   "targetPresets": {
