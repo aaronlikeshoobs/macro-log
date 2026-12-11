@@ -2228,6 +2228,42 @@
       "carb": 24,
       "status": "estimated",
       "time": "12:06"
+    },
+    {
+      "id": "e-1796948112887-0-cwm",
+      "date": "2026-12-10",
+      "meal": "Lunch",
+      "name": "Falafel flatbread (3 falafel, tahini, hummus, slaw; ~85% eaten)",
+      "cal": 610,
+      "protein": 21,
+      "fat": 30,
+      "carb": 69,
+      "status": "estimated",
+      "time": "13:30"
+    },
+    {
+      "id": "e-1796948112887-1-l4p",
+      "date": "2026-12-10",
+      "meal": "Lunch",
+      "name": "2 potato latkes with applesauce",
+      "cal": 290,
+      "protein": 5,
+      "fat": 15,
+      "carb": 34,
+      "status": "estimated",
+      "time": "13:30"
+    },
+    {
+      "id": "e-1796948112887-2-ddg",
+      "date": "2026-12-10",
+      "meal": "Lunch",
+      "name": "Sour cream with latkes",
+      "cal": 60,
+      "protein": 1,
+      "fat": 6,
+      "carb": 1,
+      "status": "estimated",
+      "time": "13:30"
     }
   ],
   "targetPresets": {
