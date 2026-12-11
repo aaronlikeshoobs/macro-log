@@ -2317,13 +2317,25 @@
       "id": "e-1797018440113-0-1b1",
       "date": "2026-12-11",
       "meal": "Snack",
-      "name": "Vega protein shake (with creatine)",
+      "name": "Vega protein shake (half spilled, half drunk)",
+      "cal": 80,
+      "protein": 15,
+      "fat": 1.5,
+      "carb": 2.5,
+      "status": "estimated",
+      "time": "11:47"
+    },
+    {
+      "id": "e-1797020748246-0-rml",
+      "date": "2026-12-11",
+      "meal": "Snack",
+      "name": "Vega protein shake #2 (half creatine)",
       "cal": 160,
       "protein": 30,
       "fat": 3,
       "carb": 5,
       "status": "estimated",
-      "time": "11:47"
+      "time": "12:20"
     }
   ],
   "targetPresets": {
