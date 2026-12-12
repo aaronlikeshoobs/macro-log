@@ -2348,6 +2348,78 @@
       "carb": 38,
       "status": "estimated",
       "time": "14:30"
+    },
+    {
+      "id": "e-1797090248611-0-kz6",
+      "date": "2026-12-11",
+      "meal": "Dinner",
+      "name": "Burger patty, 7 oz raw 85/15",
+      "cal": 430,
+      "protein": 35,
+      "fat": 35,
+      "carb": 0,
+      "status": "estimated",
+      "time": "19:00"
+    },
+    {
+      "id": "e-1797090248611-1-a5o",
+      "date": "2026-12-11",
+      "meal": "Dinner",
+      "name": "Bun",
+      "cal": 150,
+      "protein": 5,
+      "fat": 2,
+      "carb": 28,
+      "status": "estimated",
+      "time": "19:00"
+    },
+    {
+      "id": "e-1797090248611-2-gjp",
+      "date": "2026-12-11",
+      "meal": "Dinner",
+      "name": "Avocado on bun",
+      "cal": 100,
+      "protein": 1,
+      "fat": 9,
+      "carb": 5,
+      "status": "estimated",
+      "time": "19:00"
+    },
+    {
+      "id": "e-1797090248611-3-8c2",
+      "date": "2026-12-11",
+      "meal": "Dinner",
+      "name": "Side salad with dressing",
+      "cal": 70,
+      "protein": 2,
+      "fat": 5,
+      "carb": 5,
+      "status": "estimated",
+      "time": "19:00"
+    },
+    {
+      "id": "e-1797090248611-4-9wr",
+      "date": "2026-12-11",
+      "meal": "Dinner",
+      "name": "Applesauce, ~1 cup unsweetened",
+      "cal": 100,
+      "protein": 0,
+      "fat": 0,
+      "carb": 26,
+      "status": "estimated",
+      "time": "19:00"
+    },
+    {
+      "id": "e-1797090248611-5-uy9",
+      "date": "2026-12-11",
+      "meal": "Dinner",
+      "name": "2 gin martinis, no olives",
+      "cal": 260,
+      "protein": 0,
+      "fat": 0,
+      "carb": 1,
+      "status": "estimated",
+      "time": "19:00"
     }
   ],
   "targetPresets": {
