@@ -2648,6 +2648,30 @@
       "carb": 18,
       "status": "estimated",
       "time": "18:30"
+    },
+    {
+      "id": "e-1797274437944-0-xud",
+      "date": "2026-12-14",
+      "meal": "Breakfast",
+      "name": "Lamb and potato frittata, 1 slice (dairy-free cheddar)",
+      "cal": 240,
+      "protein": 15,
+      "fat": 16,
+      "carb": 8,
+      "status": "estimated",
+      "time": "09:30"
+    },
+    {
+      "id": "e-1797274437944-1-ot0",
+      "date": "2026-12-14",
+      "meal": "Breakfast",
+      "name": "Homemade banana bread muffin",
+      "cal": 240,
+      "protein": 3,
+      "fat": 9,
+      "carb": 36,
+      "status": "estimated",
+      "time": "09:30"
     }
   ],
   "targetPresets": {
