@@ -2696,6 +2696,66 @@
       "carb": 38,
       "status": "estimated",
       "time": "14:30"
+    },
+    {
+      "id": "e-1797347077819-0-syi",
+      "date": "2026-12-14",
+      "meal": "Snack",
+      "name": "Vega protein shake #2",
+      "cal": 160,
+      "protein": 30,
+      "fat": 3,
+      "carb": 5,
+      "status": "estimated",
+      "time": "16:30"
+    },
+    {
+      "id": "e-1797347077819-1-gpq",
+      "date": "2026-12-14",
+      "meal": "Dinner",
+      "name": "Chicken breast, ~7 oz cooked",
+      "cal": 330,
+      "protein": 62,
+      "fat": 7,
+      "carb": 0,
+      "status": "estimated",
+      "time": "18:30"
+    },
+    {
+      "id": "e-1797347077819-2-vwz",
+      "date": "2026-12-14",
+      "meal": "Dinner",
+      "name": "Brown rice, ~3/4 cup",
+      "cal": 165,
+      "protein": 4,
+      "fat": 1.5,
+      "carb": 35,
+      "status": "estimated",
+      "time": "18:30"
+    },
+    {
+      "id": "e-1797347077819-3-rqu",
+      "date": "2026-12-14",
+      "meal": "Dinner",
+      "name": "Roasted carrots",
+      "cal": 80,
+      "protein": 1,
+      "fat": 3,
+      "carb": 12,
+      "status": "estimated",
+      "time": "18:30"
+    },
+    {
+      "id": "e-1797347077819-4-43q",
+      "date": "2026-12-14",
+      "meal": "Dinner",
+      "name": "Roasted purple cauliflower",
+      "cal": 100,
+      "protein": 3,
+      "fat": 6,
+      "carb": 10,
+      "status": "estimated",
+      "time": "18:30"
     }
   ],
   "targetPresets": {
