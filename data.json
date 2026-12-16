@@ -2924,6 +2924,42 @@
       "carb": 14,
       "status": "estimated",
       "time": "18:30"
+    },
+    {
+      "id": "e-1797446550973-0-xmi",
+      "date": "2026-12-16",
+      "meal": "Breakfast",
+      "name": "2 eggs, scrambled (no fat)",
+      "cal": 140,
+      "protein": 12,
+      "fat": 10,
+      "carb": 1,
+      "status": "estimated",
+      "time": "09:30"
+    },
+    {
+      "id": "e-1797446550973-1-iym",
+      "date": "2026-12-16",
+      "meal": "Breakfast",
+      "name": "Homemade blueberry waffles, 3 pieces (~1.5 waffles)",
+      "cal": 330,
+      "protein": 10,
+      "fat": 12,
+      "carb": 45,
+      "status": "estimated",
+      "time": "09:30"
+    },
+    {
+      "id": "e-1797446550973-2-804",
+      "date": "2026-12-16",
+      "meal": "Breakfast",
+      "name": "Maple syrup, ~2 tbsp",
+      "cal": 105,
+      "protein": 0,
+      "fat": 0,
+      "carb": 27,
+      "status": "estimated",
+      "time": "09:30"
     }
   ],
   "targetPresets": {
