@@ -2972,6 +2972,30 @@
       "carb": 5,
       "status": "estimated",
       "time": "12:00"
+    },
+    {
+      "id": "e-1797459599479-0-y81",
+      "date": "2026-12-16",
+      "meal": "Lunch",
+      "name": "Seasoned chicken breast, ~6 oz cooked",
+      "cal": 280,
+      "protein": 52,
+      "fat": 6,
+      "carb": 0,
+      "status": "estimated",
+      "time": "14:15"
+    },
+    {
+      "id": "e-1797459599479-1-3g6",
+      "date": "2026-12-16",
+      "meal": "Lunch",
+      "name": "Brown rice, ~1 cup cooked",
+      "cal": 215,
+      "protein": 5,
+      "fat": 2,
+      "carb": 45,
+      "status": "estimated",
+      "time": "14:15"
     }
   ],
   "targetPresets": {
