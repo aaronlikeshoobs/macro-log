@@ -3080,6 +3080,42 @@
       "carb": 22,
       "status": "estimated",
       "time": "20:00"
+    },
+    {
+      "id": "e-1797530710865-0-3zh",
+      "date": "2026-12-17",
+      "meal": "Breakfast",
+      "name": "Homemade turkey/pork sausage patty, 4 oz raw",
+      "cal": 165,
+      "protein": 21,
+      "fat": 10,
+      "carb": 0,
+      "status": "estimated",
+      "time": "09:45"
+    },
+    {
+      "id": "e-1797530710865-1-0g8",
+      "date": "2026-12-17",
+      "meal": "Breakfast",
+      "name": "3 eggs, scrambled (no fat assumed)",
+      "cal": 210,
+      "protein": 18,
+      "fat": 15,
+      "carb": 2,
+      "status": "estimated",
+      "time": "09:45"
+    },
+    {
+      "id": "e-1797530710865-2-dq6",
+      "date": "2026-12-17",
+      "meal": "Breakfast",
+      "name": "Oatmeal bowl: hemp, pepitas, raisins, walnuts, milk, sweetener",
+      "cal": 370,
+      "protein": 12,
+      "fat": 17.5,
+      "carb": 44,
+      "status": "estimated",
+      "time": "09:45"
     }
   ],
   "targetPresets": {
