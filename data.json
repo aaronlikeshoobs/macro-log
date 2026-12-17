@@ -2996,6 +2996,90 @@
       "carb": 45,
       "status": "estimated",
       "time": "14:15"
+    },
+    {
+      "id": "e-1797524117860-0-bg6",
+      "date": "2026-12-16",
+      "meal": "Dinner",
+      "name": "Steak (skirt/hanger), ~6 oz cooked",
+      "cal": 380,
+      "protein": 40,
+      "fat": 23,
+      "carb": 0,
+      "status": "estimated",
+      "time": "18:30"
+    },
+    {
+      "id": "e-1797524117860-1-s95",
+      "date": "2026-12-16",
+      "meal": "Dinner",
+      "name": "Sauteed maitake mushrooms",
+      "cal": 60,
+      "protein": 2,
+      "fat": 4,
+      "carb": 5,
+      "status": "estimated",
+      "time": "18:30"
+    },
+    {
+      "id": "e-1797524117860-2-d0u",
+      "date": "2026-12-16",
+      "meal": "Dinner",
+      "name": "Pan-fried potatoes, ~1 cup diced",
+      "cal": 220,
+      "protein": 4,
+      "fat": 8,
+      "carb": 34,
+      "status": "estimated",
+      "time": "18:30"
+    },
+    {
+      "id": "e-1797524117860-3-mle",
+      "date": "2026-12-16",
+      "meal": "Dinner",
+      "name": "Salad with dressing",
+      "cal": 60,
+      "protein": 2,
+      "fat": 4,
+      "carb": 5,
+      "status": "estimated",
+      "time": "18:30"
+    },
+    {
+      "id": "e-1797524117860-4-l6g",
+      "date": "2026-12-16",
+      "meal": "Dinner",
+      "name": "Dark beer, 1 x 12 oz",
+      "cal": 180,
+      "protein": 2,
+      "fat": 0,
+      "carb": 16,
+      "status": "estimated",
+      "time": "18:30"
+    },
+    {
+      "id": "e-1797524117860-5-5h9",
+      "date": "2026-12-16",
+      "meal": "Snack",
+      "name": "Mixed nuts, 1/2 cup",
+      "cal": 400,
+      "protein": 12,
+      "fat": 36,
+      "carb": 17,
+      "status": "estimated",
+      "time": "20:00"
+    },
+    {
+      "id": "e-1797524117860-6-wnk",
+      "date": "2026-12-16",
+      "meal": "Snack",
+      "name": "Kirkland protein bar",
+      "cal": 190,
+      "protein": 21,
+      "fat": 8,
+      "carb": 22,
+      "status": "estimated",
+      "time": "20:00"
     }
   ],
   "targetPresets": {
