@@ -3236,6 +3236,30 @@
       "carb": 18,
       "status": "estimated",
       "time": "20:30"
+    },
+    {
+      "id": "e-1797615811208-0-3yv",
+      "date": "2026-12-18",
+      "meal": "Breakfast",
+      "name": "3 eggs, scrambled (no fat assumed)",
+      "cal": 210,
+      "protein": 18,
+      "fat": 15,
+      "carb": 2,
+      "status": "estimated",
+      "time": "09:30"
+    },
+    {
+      "id": "e-1797615811208-1-b6p",
+      "date": "2026-12-18",
+      "meal": "Breakfast",
+      "name": "Ground pork and beef, ~5 oz cooked",
+      "cal": 380,
+      "protein": 33,
+      "fat": 26,
+      "carb": 0,
+      "status": "estimated",
+      "time": "09:30"
     }
   ],
   "targetPresets": {
