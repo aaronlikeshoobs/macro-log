@@ -3260,6 +3260,18 @@
       "carb": 0,
       "status": "estimated",
       "time": "09:30"
+    },
+    {
+      "id": "e-1797625364641-0-br7",
+      "date": "2026-12-18",
+      "meal": "Snack",
+      "name": "Epic Wagyu beef steak strip, 1 strip",
+      "cal": 90,
+      "protein": 6,
+      "fat": 6,
+      "carb": 3,
+      "status": "estimated",
+      "time": "12:15"
     }
   ],
   "targetPresets": {
